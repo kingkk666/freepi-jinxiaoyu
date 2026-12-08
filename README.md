@@ -1,6 +1,12 @@
 # FreePi小金鱼
 
+没学历 老电脑 使用ai 搞了一宿
+
 macOS 上的中文 AI 对话应用，个人改造版。界面全中文，图标是一只金色小鲸鱼。
+
+（ Intel版和M版通用版，个人改造版） 只有Intel版macOS 13.7.8 安装测试了
+
+关于 FreePi：基于 DeepSeek Harness 构建
 
 ## 下载
 
